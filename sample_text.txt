@@ -1,0 +1,8 @@
+Welcome to CodeAlpha Python Programming Internship.
+
+For internship support, contact services@codealpha.tech.
+For general queries, email services.codealpha@gmail.com.
+Student email example: naman.phogat@example.com.
+Project support: project.team@internship.org.
+
+Thank you.
